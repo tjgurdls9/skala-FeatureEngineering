@@ -1,0 +1,13 @@
+.DS_Store
+**/.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.claude/settings.local.json
+.claude/worktrees/
+
+# 강의 제공 자료(가이드/템플릿) — 본인 결과물만 추적
+종합실습_가이드_Feature Engineering.ipynb
+종합실습_결과물_Feature Engineering_OOO.xlsx
+
+# 제출용 압축본 (같은 이름 디렉토리와 내용 중복)
+종합실습_결과물_FeatureEngineering_서혁인.zip
