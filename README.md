@@ -4,7 +4,6 @@ SKALA Feature Engineering 실습. Titanic 생존 예측 데이터를 대상으�
 
 ## 파일
 
-- `Feature Engineering.ipynb` — 수업 중 진행한 단계별 실습
 - `종합실습_결과물_Feature Engineering_서혁인.ipynb` — 종합실습 제출본
 - `종합실습_결과물_FeatureEngineering_서혁인/` — 제출 패키지 (노트북 + 결과 xlsx)
 
@@ -42,3 +41,5 @@ Train과 Test 정확도 차이가 큰 편이라 과적합이 남아 있습니다
 pip install pandas numpy scikit-learn matplotlib seaborn
 jupyter notebook
 ```
+
+수업용 `Feature Engineering.ipynb`와 배포 가이드는 업로드하지 않습니다. 직접 작성한 종합실습 제출 결과만 포함합니다.

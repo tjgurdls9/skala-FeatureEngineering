@@ -11,3 +11,6 @@ __pycache__/
 
 # 제출용 압축본 (같은 이름 디렉토리와 내용 중복)
 종합실습_결과물_FeatureEngineering_서혁인.zip
+
+# Course materials and supplied teaching templates stay local.
+/Feature Engineering.ipynb
